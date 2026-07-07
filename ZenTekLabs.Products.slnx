@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ZenTekLabs.Products.Api/ZenTekLabs.Products.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ZenTekLabs.Products.Api.Tests/ZenTekLabs.Products.Api.Tests.csproj" />
+  </Folder>
+</Solution>
